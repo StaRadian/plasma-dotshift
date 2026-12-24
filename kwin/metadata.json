@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Id": "dotshift",
+        "Name": "DotShift Window Drop",
+        "Description": "Drag a window by its title bar and release it on a DotShift desktop dot.",
+        "Version": "0.1.0",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "StaRadian"
+            }
+        ],
+        "Website": "https://github.com/StaRadian/plasma-dotshift"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}

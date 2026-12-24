@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "io.github.staradian.dotshift",
+        "Name": "DotShift",
+        "Icon": "preferences-desktop-virtual",
+        "Category": "Windows and Tasks",
+        "Version": "0.1.0",
+        "License": "MIT",
+        "Description": "Switch virtual desktops and drop task icons onto desktop dots.",
+        "Authors": [
+            {
+                "Name": "StaRadian"
+            }
+        ],
+        "Website": "https://github.com/StaRadian/plasma-dotshift"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
